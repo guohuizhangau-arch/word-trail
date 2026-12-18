@@ -1,0 +1,87 @@
+<!doctype html><html lang="en-AU"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Koala Word Trail • Year 3</title><style>
+*{box-sizing:border-box}body{margin:0;background:#fff8e7;color:#193f40;font: bold 17px 'Trebuchet MS','Segoe UI',sans-serif}body,button{color:#163f40}main,header,footer{width:min(940px,94%);margin:auto}header,.row,footer{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}header{padding:18px 0;font-size:23px;letter-spacing:-1px}button{cursor:pointer;font:inherit;min-height:46px;background:white;border:2px solid #183e40;border-radius:16px;box-shadow:0 4px #183e40;padding:9px 17px;transition:transform .15s}button:hover:not(:disabled){transform:translateY(-2px);background:#ffecaf}button:active:not(:disabled){transform:translateY(3px);box-shadow:none}button:focus-visible{outline:4px solid #ed6732;outline-offset:4px}button:disabled{opacity:.45;cursor:default}header button,footer,small{font-size:14px;letter-spacing:0}.sun,#start,#next{background:#ffcb46}.banner{position:relative;overflow:hidden;background:#a9e6ed;border:2px solid;border-radius:30px;padding:32px 4%;isolation:isolate}.banner svg{position:absolute;right:0;top:0;height:100%;width:55%;z-index:-1}.tag{font-size:13px;letter-spacing:2px;text-transform:uppercase}h1,h2{margin:6px 0 12px;font-family:'Arial Rounded MT Bold','Trebuchet MS',sans-serif;letter-spacing:-1px}h1{font-size:clamp(33px,5vw,52px)}p{line-height:1.5;margin:10px 0 18px}#start{font-size:21px;padding:13px 26px}.trail{position:relative;display:grid;grid-template-columns:repeat(6,1fr);gap:32px 8px;padding:20px 0}.trail:before{content:'';position:absolute;inset:25% 7% 27%;border:4px dashed #b9b596;border-left:none;border-radius:0 90px 90px 0;z-index:-1}.stop{border:0;box-shadow:none;background:#fff8e7;padding:2px;font-size:14px;justify-self:center;min-width:90px}.stop b{display:block;margin:0 auto 10px;width:60px;height:56px;line-height:52px;border-radius:50%;border:2px solid;background:#ffd6b9;box-shadow:0 5px #cc815a;font-size:23px}.stop:nth-child(3n) b{background:#b4e1f6;box-shadow:0 5px #70adc6}.stop:nth-child(3n+2) b,.done b{background:#bde9bc;box-shadow:0 5px #6abc98}.stop.current b{background:#ffcc45;outline:3px dashed #ca6722;outline-offset:5px}.stop.done b{background:#15786b;color:white}.section{margin-top:24px}footer{padding:18px 0;border-top:2px dashed #dacfb2;justify-content:center;line-height:1.6;text-align:center}.school{color:#526e67}article{max-width:730px;margin:10px auto 28px;text-align:center;background:white;border:2px solid;border-radius:30px;padding:26px;box-shadow:0 7px #b8d6bb}article h1{overflow-wrap:anywhere}article p{font-size:21px;font-weight:500}article button{margin:6px}article .tag{color:#136757}.pic{font-size:64px;display:block;margin:16px 0 0}.tile{font-size:25px;width:46px;padding:0;background:#ffe195;margin:5px 3px}.choice{font-size:21px}.good{background:#b3efc4}.line{font: bold clamp(20px,5vw,34px) monospace;letter-spacing:3px;padding:14px 0;color:#15675c}.track{display:flex;gap:6px;margin:18px auto}.track i{height:9px;background:#e6efec;border-radius:10px;flex:1}.track .lit{background:#24957d}#note{min-height:28px;margin:14px auto;color:#116550}.small{font-size:15px;box-shadow:none;border:1px solid #97b6b1}#warn,#sound{text-align:center;background:#ffe1ba;line-height:1.6}details{margin:16px 0}summary{cursor:pointer;padding:12px;background:#e2f1de;border-radius:12px}.entry{padding:10px;border-bottom:1px dashed #abbfb9}.entry span{font-weight:400}.pop{animation:pop .4s}@keyframes pop{50%{transform:scale(1.12)}}@media(max-width:720px){.trail{grid-template-columns:repeat(3,1fr);gap:22px 3px}.trail:before{display:none}.stop{order:initial!important}.banner{padding:20px 14px 140px}.banner svg{top:auto;bottom:-14px;width:100%;height:168px}.banner p{margin:5px 0 12px;font-size:15px}header{font-size:19px}header button{padding:7px}article{padding:15px 6px}.tag{letter-spacing:1px}.pic{font-size:50px}.section{font-size:14px}.section h2{margin:0}.stop{min-width:0}article p{font-size:18px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}</style>
+<header><span>🐨 Koala Word Trail</span><div><button onclick="home()">Map</button> <button onclick="book()">Word book</button></div></header><div id="warn"></div><main></main><div id="sound" role="status"></div><footer>Year 3 · Australian English &nbsp; / &nbsp; <span class="school">Home practice · 家庭练习，非学校指定词表</span></footer>
+<template id="art"><svg viewBox="0 0 460 260" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><circle cx="370" cy="70" r="48" fill="#ffdc6a"/><path fill="white" d="M42 64q0-20 23-17q20-42 46-7q25-7 31 24zM309 95q5-18 25-13q24-36 46 1q17-1 24 12z"/><path fill="#64beb1" d="M0 260Q72 87 184 180Q290 43 469 185V270Z"/><path fill="#278579" d="M15 260Q140 137 261 223Q410 102 476 174V270Z"/><path fill="#fbdf93" d="M0 260Q75 186 182 237Q293 175 460 238V270Z"/><g stroke="#193e42" stroke-width="4" stroke-linejoin="round"><rect x="150" y="154" width="160" height="127" rx="56" fill="#e58b3f"/><path fill="#ffbd49" d="M167 270V210Q231 169 292 207V270"/><path stroke="#247265" stroke-width="13" d="M187 195l7 69m77-69-7 69"/><g fill="#91b1bf"><circle cx="151" cy="108" r="49"/><circle cx="307" cy="108" r="49"/></g><g fill="#ffc3aa" stroke="none"><circle cx="151" cy="108" r="32"/><circle cx="307" cy="108" r="32"/></g><path fill="#a7c5ce" d="M139 152Q139 57 229 56T320 152Q320 210 229 211T139 152Z"/><ellipse fill="#f6f3e4" stroke="none" cx="229" cy="170" rx="58" ry="37"/><g fill="#193e42"><ellipse cx="185" cy="135" rx="6" ry="9"/><ellipse cx="273" cy="135" rx="6" ry="9"/><path d="M211 156Q212 129 229 129T247 156Q245 167 229 167T211 156"/></g><path d="M217 176q12 15 25 0" fill="none" stroke-linecap="round"/><path fill="#ffcd4c" d="M156 75L174 28Q178 20 202 26Q231 38 255 25Q284 17 288 34L303 76Z"/><path d="M158 68Q230 81 301 68" stroke="#bd6329" stroke-width="13"/><ellipse cx="229" cy="80" rx="111" ry="13" fill="#ffdb78"/><path d="M204 218l54 14 63-23-3 60H201Z" fill="#fff6d7"/><path d="M258 232v38"/><path d="M220 240q62 23 74-10" stroke="#ee7951" stroke-dasharray="6 5" fill="none"/><g fill="#a7c5ce"><ellipse cx="201" cy="251" rx="22" ry="19"/><ellipse cx="315" cy="248" rx="22" ry="19"/></g></g></svg></template>
+<script>
+const words=`buses|公交车（复数）|Two buses stop here.|🚌
+dishes|盘子（复数）|I wash the dishes.|🍽️
+boxes|盒子（复数）|We pack three boxes.|📦
+beaches|海滩（复数）|We visit two beaches.|🏖️
+lunches|午餐（复数）|We pack our lunches.|🥪
+short|短的|My pencil is short.|✏️
+shorter|更短的|This pencil is shorter.|🖍️
+shortest|最短的|Find the shortest stick.|📏
+closer|更近|Come closer to me.|👣
+closest|最近的|Which tree is closest?|🌳
+sport|运动|My favourite sport is cricket.|🏏
+fortnight|两周|A fortnight is two weeks.|📅
+board|木板|We paint a wooden board.|🪵
+nurse|护士|The nurse helps me.|🧑‍⚕️
+turn|转弯|Turn left here.|↩️
+whole|整个的|I ate a whole apple.|🍎
+hole|洞|A rabbit hides in a hole.|🕳️
+break|休息|Let's take a break.|🛋️
+brake|刹车|Use the brake to stop.|🚲
+weather|天气|The weather is sunny.|🌤️
+knee|膝盖|I hurt my knee.|🦵
+knife|刀|Dad uses a knife.|🔪
+knock|敲门|Please knock first.|🚪
+write|写|I write my name.|📝
+wrist|手腕|My watch is on my wrist.|⌚
+cloud|云|That cloud looks like a fish.|☁️
+shout|大喊|We shout for help.|📣
+crown|王冠|The king wears a crown.|👑
+town|小镇|We live in a small town.|🏘️
+paw|爪子|My dog lifts a paw.|🐾
+bridge|桥|We cross the bridge.|🌉
+fridge|冰箱|Milk goes in the fridge.|🥛
+edge|边缘|Stay away from the edge.|⛰️
+badge|徽章|I wear a shiny badge.|🏅
+page|书页|Turn the page.|📖
+leaf|树叶|A leaf falls down.|🍃
+leaves|树叶（复数）|Green leaves grow on trees.|🌿
+branch|树枝|A bird sits on a branch.|🐦
+roots|根（复数）|Roots take in water.|🌱
+seed|种子|I plant a seed.|🌰
+colour|颜色|What colour is the sky?|🎨
+favourite|最喜欢的|Mango is my favourite fruit.|🥭
+centre|中心|Stand in the centre.|🎯
+metre|米（长度单位）|This rope is one metre long.|📏
+neighbour|邻居|Our neighbour has a cat.|🏡
+share|分享|We share our snacks.|🍇
+collect|收集|I collect shells.|🐚
+compare|比较|Compare the two photos.|🖼️
+explain|解释|Can you explain the rules?|💬
+choose|选择|Choose a book.|📚
+healthy|健康的|Fruit is a healthy snack.|🍓
+calm|平静的|The sea is calm.|🌅
+rough|粗糙的|Tree bark feels rough.|🪵
+smooth|光滑的|This stone feels smooth.|🪨
+gentle|轻柔的|Use a gentle touch.|🪶
+explore|探索|We explore a cave.|🔦
+support|支撑|Strong legs support the table.|🪑
+coast|海岸|We walk along the coast.|🌊
+island|岛屿|A boat takes us to the island.|🏝️
+journey|旅程|Our journey starts here.|🗺️`.split('\n').map(x=>x.split('|'));
+const names=['More than one','Compare','Or & ur','Sound twins','Silent letters','Cloud trail','Soft g','Tree house','Aussie words','In class','Feel it','Adventure'];
+const $=s=>document.querySelector(s),main=$('main'),key='koala.trail.1',range=n=>Array.from({length:n},(_,i)=>i),group=n=>range(5).map(i=>5*n+i),fresh=()=>({done:[],review:[],active:false});let S=fresh(),canSave=true;
+function warn(){canSave=false;$('#warn').textContent='Progress is temporary · 无法保存，请勿关闭页面'}
+try{let a=JSON.parse(localStorage.getItem(key));if(a){if(![a.done,a.review].every(x=>Array.isArray(x)&&x.every(Number.isInteger))||a.done.some(i=>!names[i])||a.review.some(i=>!words[i])||a.active&&(!a.deck.every(i=>words[i])||!words[a.deck[a.i]]||typeof a.typed!='string'||!['learn','pick','spell'].includes(a.phase)))throw Error();S=a}}catch{warn()}
+function save(){if(canSave)try{localStorage.setItem(key,JSON.stringify(S))}catch{warn()}}
+function stop(){window.speechSynthesis?.cancel();$('#sound').textContent=''}
+function say(text){stop();let fail=()=>$('#sound').textContent='Voice unavailable · 请家长帮忙读一下';try{let u=new SpeechSynthesisUtterance(text),v=speechSynthesis.getVoices().filter(x=>/^en/i.test(x.lang));let best=v.find(x=>/^en[-_]AU/i.test(x.lang)&&x.localService)||v.find(x=>x.localService)||v.find(x=>x.lang=='en-AU')||v[0];if(best)u.voice=best;u.lang=best?.lang||'en-AU';u.rate=.82;u.onerror=e=>{if(!['canceled','interrupted'].includes(e.error))fail()};speechSynthesis.speak(u)}catch{fail()}}
+function show(html){stop();main.innerHTML=html;scrollTo(0,0)}
+function home(){let n=names.findIndex((_,i)=>!S.done.includes(i));if(n<0)n=0;let k=S.active?S.level:n;
+show(`<div class="banner">${$('#art').innerHTML}<div class="tag">Year 3 &nbsp; / &nbsp; ${k<0?'Review':'Stop '+(k+1)}</div><h1>G’day, Explorer!</h1><p>${k<0?'Try again':names[k]} · ${S.active?S.deck.length:5} words</p><button id="start" onclick="${S.active?'play()':`begin(${n})`}">${S.active?'Continue':'Let’s play'} &nbsp; ➜</button></div><div class="row section"><h2>My trail &nbsp; <small>⭐ ${S.done.length} / ${names.length}</small></h2><button id="review" ${!S.review.length?'disabled':''} onclick="begin(-1)">↻ Review (${S.review.length})</button></div><div class="trail">${names.map((x,i)=>`<button class="stop ${S.done.includes(i)?'done':''} ${i===k?'current':''}" style="order:${i<6?i:17-i}" onclick="begin(${i})"><b>${S.done.includes(i)?'★':i+1}</b>${x}</button>`).join('')}</div>`)}
+function book(){show(`<h2>Word book · ${words.length}</h2>${names.map((name,n)=>`<details><summary>${n+1}. ${name}</summary>${group(n).map(j=>{let [w,z,e,p]=words[j];return `<div class="entry"><button class="small" onclick="say(words[${j}][0])">${p} ${w} 🔊</button> ${z} ${S.review.includes(j)?'↻':''}<p><span>${e}</span></p></div>`}).join('')}<button onclick="begin(${n})">Play this stop ➜</button></details>`).join('')}`)}
+function begin(n){if(S.active&&n===S.level)return play();if(S.active&&!confirm('Start a different stop? This replaces the unfinished round. 将替换未完成的练习。'))return;Object.assign(S,{active:true,level:n,deck:n<0?S.review.slice(0,5):group(n),i:0,phase:'learn',typed:'',help:false});play()}
+function shuffle(a){for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function flag(){S.help=true;let j=S.deck[S.i];if(!S.review.includes(j))S.review.push(j);save()}
+function play(){save();const j=S.deck[S.i],[w,z,e,p]=words[j],learn=S.phase==='learn',pick=S.phase==='pick',count=S.deck.length;
+let body=learn?`<span class="pic">${p}</span><h1>${w}</h1><div>${z}</div><p>${e}</p><button class="small" onclick="say(words[${j}][2])">🔊 Sentence</button>`:pick?`<h2>Find the word</h2><span class="pic">${p}</span><p>${z}</p><div>${shuffle([j,...shuffle(group(Math.floor(j/5)).filter(i=>i!==j)).slice(0,2)]).map(i=>`<button class="choice" ${i===j?'data-ok':''} onclick="choose(this)">${words[i][0]}</button>`).join('')}</div>`:`<h2>Build the word</h2><p>${p} ${z}</p><div class="line"></div><div>${shuffle([...w]).map(c=>`<button class="tile" onclick="tap('${c}')">${c}</button>`).join('')}</div><button class="small" id="undo" onclick="S.typed=S.typed.slice(0,-1);paint()">⌫ Undo</button><button class="small" id="hint" onclick="flag();tap('${w}'[S.typed.length])">💡 Hint</button>`;
+show(`<article><div class="tag">${learn?'1 · Discover':pick?'2 · Match':'3 · Spell'} &nbsp; / &nbsp; ${S.i+1} of ${count}</div><div class="track">${range(count).map(i=>`<i class="${i<=S.i?'lit':''}"></i>`).join('')}</div><button id="listen" onclick="say(words[${j}][0])">🔊 Listen</button>${body}<div id="note" role="status"></div><button id="next" onclick="next()" ${learn?'':'disabled'}>${learn&&S.i===count-1?'Play match':'Next'} ➜</button></article>`);if(S.phase==='spell')paint()}
+function choose(b){if(b.hasAttribute('data-ok')){b.classList.add('good');document.querySelectorAll('.choice').forEach(x=>x.disabled=true);$('#note').textContent='That’s it!';$('#next').disabled=false}else{flag();b.disabled=true;$('#note').textContent='Try another word.'}}
+function tap(c){let w=words[S.deck[S.i]][0];if(S.typed===w)return;if(c===w[S.typed.length]){S.typed+=c;paint()}else{flag();$('#note').textContent='Try a different letter.'}}
+function paint(){let w=words[S.deck[S.i]][0],ok=S.typed===w,used=[...S.typed];$('.line').textContent=S.typed+'_'.repeat(w.length-S.typed.length);document.querySelectorAll('.tile').forEach(b=>{let i=used.indexOf(b.textContent);b.disabled=i>=0;if(i>=0)used.splice(i,1)});$('#next').disabled=!ok;$('#hint').disabled=ok;$('#undo').disabled=!S.typed;$('#note').textContent=ok?'✨ You built it! '+w:'';save()}
+function next(){if($('#next').disabled)return;if(S.phase==='learn'){if(++S.i===S.deck.length){S.i=0;S.phase='pick'}}else if(S.phase==='pick')S.phase='spell';else{let j=S.deck[S.i];S.review=S.review.filter(x=>x!==j);if(S.help)S.review.push(j);S.help=false;S.typed='';S.phase='pick';if(++S.i===S.deck.length){S.active=false;if(S.level>=0&&!S.done.includes(S.level))S.done.push(S.level);save();return show(`<article><span class="pic pop">${S.level<0?'🐨':'🌟'}</span><h1>Nice work, Explorer!</h1><p>${S.deck.map(i=>words[i][0]).join(' · ')}</p><p>Take a stretch. See you on the trail!</p><button class="sun" onclick="home()">Back to map</button></article>`)}}play()}
+addEventListener('keydown',e=>{if(e.repeat||e.ctrlKey||e.altKey||e.metaKey||!$('.tile'))return;if(/^[a-z]$/i.test(e.key))tap(e.key.toLowerCase());if(e.key==='Backspace'){e.preventDefault();$('#undo').click()}});home();</script></html>
